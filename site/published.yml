@@ -30,6 +30,8 @@
         Evolutionary Algorithms: From Benchmark Problems to Industrial
         Application},
     	journal = {Computo},
+    	volume = {5},
+    	number = {3},
     	date = {2026-09-03},
     	url = {https://computo-journal.org/published-202609-perrignon-multi/},
     	doi = {10.57750/zq4m-sj18},
@@ -88,6 +90,8 @@
     	title = {Should We Correct the Bias in {Confidence} {Bands} for
         {Repeated} {Functional} {Data?}},
     	journal = {Computo},
+    	volume = {5},
+    	number = {2},
     	date = {2026-07-20},
     	url = {https://computo-journal.org/published-202606-devijver-scb/},
     	doi = {10.57750/nmyg-wg36},
@@ -163,6 +167,8 @@
         Individual Case Safety Reports Using Computational Statistics on
         Disproportionality Measures},
     	journal = {Computo},
+    	volume = {5},
+    	number = {1},
     	date = {2026-07-15},
     	url = {https://computo-journal.org/published-202605-bangard-adverse/},
     	doi = {10.57750/7e54-2z98},
@@ -241,6 +247,8 @@
     	title = {Variational Inference for Approximate Objective Priors Using
         Neural Networks},
     	journal = {Computo},
+    	volume = {4},
+    	number = {7},
     	date = {2025-12-01},
     	url = {https://computo-journal.org/published-202512-baillie-varp/},
     	doi = {10.57750/76fh-t442},
@@ -297,9 +305,11 @@
     @article{alquier2025,
     	author = {Alquier, Pierre and Gerber, Mathieu},
     	publisher = {French Statistical Society},
-    	title = {`regMMD`: An {`R`} Package for Parametric Estimation and
+    	title = {regMMD: An {R} Package for Parametric Estimation and
         Regression with Maximum Mean Discrepancy},
     	journal = {Computo},
+    	volume = {4},
+    	number = {6},
     	date = {2025-11-18},
     	url = {https://computo-journal.org/published-202511-alquier-regmmd/},
     	doi = {10.57750/d6d1-gb09},
@@ -356,6 +366,8 @@
     	title = {Fast Confidence Bounds for the False Discovery Proportion
         over a Path of Hypotheses},
     	journal = {Computo},
+    	volume = {4},
+    	number = {5},
     	date = {2025-10-09},
     	url = {https://computo-journal.org/published-202510-durand-fast/},
     	doi = {10.57750/efbs-ef14},
@@ -411,6 +423,8 @@
     	publisher = {French Statistical Society},
     	title = {Draw {Me} a {Simulator}},
     	journal = {Computo},
+    	volume = {4},
+    	number = {4},
     	date = {2025-09-08},
     	url = {https://computo-journal.org/published-202509-boulet-simulator/},
     	doi = {10.57750/w1hj-dw22},
@@ -456,6 +470,8 @@
     	title = {Model-Based {Clustering} and {Variable} {Selection} for
         {Multivariate} {Count} {Data}},
     	journal = {Computo},
+    	volume = {4},
+    	number = {3},
     	date = {2025-07-01},
     	url = {https://computo-journal.org/published-202507-jacques-count-data/},
     	doi = {10.57750/6v7b-8483},
@@ -513,6 +529,8 @@
     	title = {Reservoir {Computing} in {R:} A {Tutorial} for {Using}
         Reservoirnet to {Predict} {Complex} {Time-Series}},
     	journal = {Computo},
+    	volume = {4},
+    	number = {2},
     	date = {2025-06-27},
     	url = {https://computo-journal.org/published-202505-ferte-reservoirnet/},
     	doi = {10.57750/arxn-6z34},
@@ -575,6 +593,8 @@
     	publisher = {French Statistical Society},
     	title = {Efficient Simulation of Individual-Based Population Models},
     	journal = {Computo},
+    	volume = {4},
+    	number = {1},
     	date = {2025-01-27},
     	url = {https://computo-journal.org/published-202412-giorgi-efficient/},
     	doi = {10.57750/sfxn-1t05},
@@ -633,6 +653,8 @@
     	publisher = {French Statistical Society},
     	title = {Spectral {Bridges}},
     	journal = {Computo},
+    	volume = {3},
+    	number = {8},
     	date = {2024-12-13},
     	url = {https://computo-journal.org/published-202412-ambroise-spectral/},
     	doi = {10.57750/1gr8-bk61},
@@ -691,9 +713,11 @@
     @article{susmann2024,
     	author = {Susmann, Herbert and Chambaz, Antoine and Josse, Julie},
     	publisher = {French Statistical Society},
-    	title = {AdaptiveConformal: {An} {`R`} {Package} for {Adaptive}
+    	title = {AdaptiveConformal: {An} {R} {Package} for {Adaptive}
         {Conformal} {Inference}},
     	journal = {Computo},
+    	volume = {3},
+    	number = {7},
     	date = {2024-07-18},
     	url = {https://computo-journal.org/published-202407-susmann-adaptive-conformal/},
     	doi = {10.57750/edan-5f53},
@@ -768,6 +792,8 @@
     	title = {Bayesian Spatiotemporal Modelling of Wildfire Occurrences and
         Sizes for Projections Under Climate Change},
     	journal = {Computo},
+    	volume = {3},
+    	number = {6},
     	date = {2024-07-12},
     	url = {https://computo-journal.org/published-202407-legrand-wildfires/},
     	doi = {10.57750/4y84-4t68},
@@ -845,6 +871,8 @@
     	title = {Geometric-Based {Pruning} {Rules} for {Change} {Point}
         {Detection} in {Multiple} {Independent} {Time} {Series}},
     	journal = {Computo},
+    	volume = {3},
+    	number = {5},
     	date = {2024-07-12},
     	url = {https://computo-journal.org/published-202406-pishchagina-change-point/},
     	doi = {10.57750/9vvx-eq57},
@@ -910,6 +938,8 @@
     	title = {Peerannot: Classification for Crowdsourced Image Datasets
         with {Python}},
     	journal = {Computo},
+    	volume = {3},
+    	number = {4},
     	date = {2024-05-07},
     	url = {https://computo-journal.org/published-202402-lefort-peerannot/},
     	doi = {10.57750/qmaz-gr91},
@@ -963,6 +993,8 @@
     	title = {Optimal Projection for Parametric Importance Sampling in High
         Dimensions},
     	journal = {Computo},
+    	volume = {3},
+    	number = {3},
     	date = {2024-03-11},
     	url = {https://computo-journal.org/published-202402-elmasri-optimal/},
     	doi = {10.57750/jjza-6j82},
@@ -1011,6 +1043,8 @@
     	publisher = {French Statistical Society},
     	title = {Point {Process} {Discrimination} {According} to {Repulsion}},
     	journal = {Computo},
+    	volume = {3},
+    	number = {2},
     	date = {2024-01-25},
     	url = {https://computo-journal.org/published-202401-adrat-repulsion/},
     	doi = {10.57750/3r07-aw28},
@@ -1087,6 +1121,8 @@
     	title = {A Hierarchical Model to Evaluate Pest Treatments from
         Prevalence and Intensity Data},
     	journal = {Computo},
+    	volume = {3},
+    	number = {1},
     	date = {2024-01-09},
     	url = {https://computo-journal.org/published-202312-favrot-hierarchical/},
     	doi = {10.57750/6cgk-g727},
@@ -1179,6 +1215,8 @@
     	title = {Local Tree Methods for Classification: A Review and Some Dead
         Ends},
     	journal = {Computo},
+    	volume = {2},
+    	number = {5},
     	date = {2023-12-14},
     	url = {https://computo-journal.org/published-202312-cleynen-local/},
     	doi = {10.57750/3j8m-8d57},
@@ -1249,6 +1287,8 @@
     	title = {Computing an Empirical {Fisher} Information Matrix Estimate
         in Latent Variable Models Through Stochastic Approximation},
     	journal = {Computo},
+    	volume = {2},
+    	number = {4},
     	date = {2023-11-21},
     	url = {https://computo-journal.org/published-202311-delattre-fim/},
     	doi = {10.57750/r5gx-jk62},
@@ -1317,6 +1357,8 @@
     	publisher = {French Statistical Society},
     	title = {Inference of {Multiscale} {Gaussian} {Graphical} {Models}},
     	journal = {Computo},
+    	volume = {2},
+    	number = {3},
     	date = {2023-06-28},
     	url = {https://computo-journal.org/published-202306-sanou-multiscale-glasso/},
     	doi = {10.57750/1f4p-7955},
@@ -1386,6 +1428,8 @@
     	title = {Macrolitter Video Counting on Riverbanks Using State Space
         Models and Moving Cameras},
     	journal = {Computo},
+    	volume = {2},
+    	number = {2},
     	date = {2023-02-16},
     	url = {https://computo-journal.org/published-202301-chagneux-macrolitter/},
     	doi = {10.57750/845m-f805},
@@ -1444,6 +1488,8 @@
     	publisher = {French Statistical Society},
     	title = {A {Python} {Package} for {Sampling} from {Copulae:} Clayton},
     	journal = {Computo},
+    	volume = {2},
+    	number = {1},
     	date = {2023-01-12},
     	url = {https://computo-journal.org/published-202301-boulin-clayton/},
     	doi = {10.57750/4szh-t752},
@@ -1510,6 +1556,8 @@
     	title = {Trade-Off Between Deep Learning for Species Identification
         and Inference about Predator-Prey Co-Occurrence},
     	journal = {Computo},
+    	volume = {1},
+    	number = {1},
     	date = {2022-04-22},
     	url = {https://computo-journal.org/published-202204-deeplearning-occupancy-lynx/},
     	doi = {10.57750/yfm2-5f45},
