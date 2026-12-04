@@ -1,19 +1,35 @@
 ```{=html}
 <div class="computo-publications">
 <%
-// Group items by year
+// Volume (one per year) and article number within the volume, read from the
+// BibTeX entry of the article page (citation.volume and citation.issue).
+const numbering = (item) => {
+  const vol = /\bvolume\s*=\s*\{(\d+)\}/.exec(item.bibtex || "");
+  const num = /\bnumber\s*=\s*\{(\d+)\}/.exec(item.bibtex || "");
+  return { volume: vol ? Number(vol[1]) : null, number: num ? Number(num[1]) : null };
+};
+// Items come sorted by date (most recent first). Within a year, numbered articles are
+// put in reverse order of article number, as two articles may share a date; the sort
+// is stable, so the date order is kept otherwise.
+const sorted = items.slice().sort((a, b) => {
+  if (a.year !== b.year) return Number(b.year) - Number(a.year);
+  const na = numbering(a).number, nb = numbering(b).number;
+  return (na && nb) ? nb - na : 0;
+});
+// Group published articles by year; examples and pipeline papers (placeholder DOI) get no year heading
 let currentYear = null;
-for (const item of items) {
+for (const item of sorted) {
   let gh = "https://github.com/computorg/" + item.repo;
   let pageurl = item.url ? item.url : "https://doi.org/" + item.doi;
   // Mock contributions carry a placeholder DOI (10.57750/xxx-xxx): no DOI, no reviews, no archive
   let hasdoi = item.doi && !item.doi.includes("xxx");
   let pdfurl = item.pdf ? item.pdf : (item.url ? item.url.replace(/\/?$/, "/") + "main.pdf" : "");
-  if (item.year !== currentYear) {
+  let num = numbering(item);
+  if (hasdoi && item.year !== currentYear) {
     if (currentYear !== null) { %>
 </div> <!-- End previous year section -->
     <% } %>
-    <h2 class="mt-5 mb-3 text-primary"><%= item.year %></h2>
+    <h2 class="mt-5 mb-3 text-primary"><%= item.year %><% if (num.volume) { %> <span class="volume-label">Volume <%= num.volume %></span><% } %></h2>
     <div class="year-section">
     <% currentYear = item.year;
   } %>
@@ -22,7 +38,7 @@ for (const item of items) {
         <% if (item.authors) { %>
         <p class="text-muted mb-1"><%= item.authors %></p>
         <% } %>
-        <p class="text-muted mb-2"><em>Computo</em>, <%= item.year %>.<% if (hasdoi) { %> <a href="https://doi.org/<%= item.doi %>">https://doi.org/<%= item.doi %></a><% } %></p>
+        <p class="text-muted mb-2"><em>Computo</em>, <% if (num.volume) { %>Volume <%= num.volume %> (<%= item.year %>)<% if (num.number) { %>, Article <%= num.number %><% } %><% } else { %><%= item.year %><% } %>.<% if (hasdoi) { %> <a href="https://doi.org/<%= item.doi %>">https://doi.org/<%= item.doi %></a><% } %></p>
         <div class="publication-links" role="group" aria-label="Article links">
           <a class="btn btn-outline-secondary btn-sm" href="<%= pageurl %>"><i class="bi bi-filetype-html"></i> HTML</a>
           <% if (pdfurl) { %>
@@ -49,6 +65,7 @@ for (const item of items) {
 
 <style>
   .computo-publications h5 { font-size: 1.1em; }
+  .computo-publications .volume-label { font-size: 0.6em; font-weight: normal; color: var(--bs-secondary-color, #6c757d); margin-left: 0.4em; }
   .computo-publications p { text-align: left; }
   .computo-publications .text-muted { font-size: 0.95em; }
   .publication-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
